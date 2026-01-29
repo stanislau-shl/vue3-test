@@ -30,7 +30,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
-import { useProductsStore } from '@/stores/products'
+import { useProductsStore } from '@/entities/product/model/products'
 
 const store = useProductsStore()
 const products = computed(() => store.products)
