@@ -1,6 +1,6 @@
 import { createRouter, createWebHistory } from 'vue-router'
-import ProductListView from '../views/ProductListView.vue'
-import ProductDetailView from '../views/ProductDetailView.vue'
+const ProductListView = () => import('../views/ProductListView.vue')
+const ProductDetailView = () => import('../views/ProductDetailView.vue')
 
 const router = createRouter({
   history: createWebHistory(),

@@ -85,7 +85,6 @@ export const useProductsStore = defineStore('products', {
     products: catalog,
   }),
   getters: {
-    productById: (state) => (id: number) =>
-      state.products.find((product) => product.id === id),
+    productById: (state) => (id: number) => state.products.find((product) => product.id === id),
   },
 })

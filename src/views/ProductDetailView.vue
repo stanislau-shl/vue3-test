@@ -36,7 +36,7 @@
 import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
-import { useProductsStore } from '../stores/products'
+import { useProductsStore } from '@/stores/products'
 
 const { t, locale } = useI18n()
 const route = useRoute()

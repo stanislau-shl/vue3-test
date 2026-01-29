@@ -30,7 +30,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
-import { useProductsStore } from '../stores/products'
+import { useProductsStore } from '@/stores/products'
 
 const store = useProductsStore()
 const products = computed(() => store.products)
@@ -68,7 +68,9 @@ const formatPrice = (price: number) =>
 .product-card {
   background: #ffffff;
   border-color: #e0e0e0;
-  transition: transform 160ms ease, box-shadow 160ms ease;
+  transition:
+    transform 160ms ease,
+    box-shadow 160ms ease;
 }
 
 .product-card:hover {

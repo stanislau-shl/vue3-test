@@ -24,6 +24,6 @@ const { locale, t } = useI18n()
 const currentLocale = computed(() => locale.value)
 
 const toggleLocale = () => {
-  locale.value = locale.value === 'ru' ? 'en' : 'ru'
+  locale.value = locale.value === 'en' ? 'dk' : 'en'
 }
 </script>

@@ -4,16 +4,16 @@ import { createI18n } from 'vue-i18n'
 import { createVuetify } from 'vuetify'
 import * as components from 'vuetify/components'
 import * as directives from 'vuetify/directives'
-import 'vuetify/styles'
-import App from './App.vue'
-import router from './router'
-import { messages } from './i18n'
-import './style.css'
+import 'vuetify/dist/vuetify.min.css'
+import App from '@/App.vue'
+import router from '@/router'
+import { messages } from '@/i18n'
+import '@/style.css'
 
 const i18n = createI18n({
   legacy: false,
-  locale: 'ru',
-  fallbackLocale: 'en',
+  locale: 'en',
+  fallbackLocale: 'dk',
   messages,
 })
 
