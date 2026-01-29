@@ -1,0 +1,36 @@
+export const messages = {
+  en: {
+    appTitle: 'Product Catalog',
+    language: 'Language',
+    products: {
+      title: 'All products',
+      subtitle: 'Pick an item to see details and availability.',
+      category: 'Category',
+      price: 'Price',
+      inStock: 'In stock',
+      outOfStock: 'Out of stock',
+      details: 'View details',
+      back: 'Back to catalog',
+      notFound: 'Product not found.',
+      description: 'Description',
+      availability: 'Availability',
+    },
+  },
+  ru: {
+    appTitle: 'Каталог товаров',
+    language: 'Язык',
+    products: {
+      title: 'Все товары',
+      subtitle: 'Выберите товар, чтобы открыть подробности и наличие.',
+      category: 'Категория',
+      price: 'Цена',
+      inStock: 'В наличии',
+      outOfStock: 'Нет в наличии',
+      details: 'Подробнее',
+      back: 'Назад к каталогу',
+      notFound: 'Товар не найден.',
+      description: 'Описание',
+      availability: 'Наличие',
+    },
+  },
+}
